@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "platz-reservieren",
+      "component": "designed/PlatzReservieren",
+      "title": "Platz reservieren",
+      "endpoints": [
+        {
+          "entity": "auffuehrungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "beginn",
+            "spielort",
+            "anzahl_plaetze",
+            "preis_erwachsene",
+            "preis_ermaessigt",
+            "hinweis_abendkasse"
+          ],
+          "scope": "r.v_beginn > now()",
+          "scope_description": "Datum und Beginn nach jetzt"
+        },
+        {
+          "entity": "platzbelegungen",
+          "op": "list",
+          "fields": [
+            "auffuehrung",
+            "reihe",
+            "sitznummer"
+          ],
+          "purpose": "availability",
+          "availability_fields": [
+            "auffuehrung",
+            "reihe",
+            "sitznummer"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "reservierungen",
+          "op": "create",
+          "fields": [
+            "auffuehrung",
+            "besucher_vorname",
+            "besucher_nachname",
+            "email",
+            "telefon",
+            "anzahl_erwachsene",
+            "anzahl_ermaessigt",
+            "freunde",
+            "reservierungscode"
+          ],
+          "preset_fields": {
+            "status": "reserviert"
+          },
+          "main": true
+        },
+        {
+          "entity": "platzbelegungen",
+          "op": "create",
+          "fields": [
+            "reservierung",
+            "auffuehrung",
+            "reihe",
+            "sitznummer",
+            "preisart"
+          ],
+          "chosen": [
+            "reihe",
+            "sitznummer"
+          ]
+        }
+      ]
+    }
+  ]
+}
