@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "Aufführungen": {
+      "placeholders_set": 7,
+      "defaults_keys": [
+        "beginn"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da Stammdaten einer Aufführung ohne Datumspaar oder applookup-Berechnungskette."
+    },
+    "Reservierungen": {
+      "placeholders_set": 10,
+      "defaults_keys": [
+        "status",
+        "anzahl_erwachsene",
+        "anzahl_ermaessigt"
+      ],
+      "computed_keys": [],
+      "reason": "Gesamtpreis ergibt sich aus den Ticketanzahlen mal den Preisen der Aufführung über applookup."
+    },
+    "Platzbelegungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "preisart"
+      ],
+      "computed_keys": [],
+      "reason": "Der Preis hängt von der Preisart ab (Erwachsene oder ermäßigt), das erfordert eine Fallunterscheidung, die die Formelsprache nicht kann, daher keine Formel."
+    }
+  }
+}

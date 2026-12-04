@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "Alles erledigt — {0} ist abgehakt.": "All done — {0} is marked.",
+      "Bezahlt": "Paid",
+      "Bezahlt abhaken": "Mark as paid",
+      "Filter zurücksetzen": "Reset filter",
+      "Freie Plätze je Abend": "Available seats per evening",
+      "Heute Abend offen": "Open tonight",
+      "Keine offenen Reservierungen.": "No open reservations.",
+      "Keine passende Reservierung gefunden.": "No matching reservation found.",
+      "Lege die Aufführungen an, dann kann die Reservierung starten.": "Create the performances, then reservations can start.",
+      "Neu reserviert": "New reservation",
+      "Noch keine Aufführung angelegt.": "No performance created yet.",
+      "Noch keine Reservierungen.": "No reservations yet.",
+      "Nächster Abend: offen": "Next evening: open",
+      "Plätze": "Seats",
+      "Reserviert": "Reserved",
+      "Reservierung für Anrufer": "Reservation for caller",
+      "Reservierungscode oder Name suchen": "Search reservation code or name",
+      "Stornieren": "Cancel",
+      "Storniert": "Cancelled",
+      "Verfallen": "Expired",
+      "Verfallen setzen": "Mark as expired",
+      "beim nächsten Termin": "at the next performance",
+      "frei von {0}": "{0} available",
+      "heute Abend": "tonight",
+      "{0} sind nicht erschienen — die Plätze können verfallen.": "{0} did not show up — the seats can be forfeited.",
+      "{0} {1} noch nicht bezahlt.": "{0} {1} not yet paid.",
+      "— nicht abgeholt, weniger als 15 Minuten bis Beginn. Die Plätze werden wieder frei, sobald der Status „Verfallen“ gesetzt ist.": "— not picked up, less than 15 minutes until start. The seats will be released as soon as the status \"Expired\" is set.",
+      "„{0}“: noch {1} Plätze frei, nichts offen.": "\"{0}\": {1} seats still available, nothing outstanding."
+    }
+  },
+  "v": 1
+}
